@@ -1,4 +1,28 @@
 <pre><code>
+def conv_relu_pool_forward(x, w, b, conv_param, pool_param):
+    """
+    Convenience layer that performs a convolution, a ReLU, and a pool.
+
+    Inputs:
+    - x: Input to the convolutional layer
+    - w, b, conv_param: Weights and parameters for the convolutional layer
+    - pool_param: Parameters for the pooling layer
+
+    Returns a tuple of:
+    - out: Output from the pooling layer
+    - cache: Object to give to the backward pass
+    """
+    a, conv_cache = conv_forward_fast(x, w, b, conv_param)
+    print("a.shape", a.shape) #('a.shape', (100, 32, 32, 32))
+    s, relu_cache = relu_forward(a)
+    print("s.shape", s.shape) #('s.shape', (100, 32, 32, 32))
+    out, pool_cache = max_pool_forward_fast(s, pool_param)
+    print("out.shape", out.shape) #(100, 32, 16, 16))
+    cache = (conv_cache, relu_cache, pool_cache)
+    return out, cache
+
+conv_forward_fast = conv_forward_strides
+
 def conv_forward_strides(x, w, b, conv_param):
   N, C, H, W = x.shape
   #print("x.shape", x.shape) #100, 3, 32, 32
@@ -57,4 +81,8 @@ def conv_forward_strides(x, w, b, conv_param):
   #print("cache = (x, w, b, conv_param, x_cols)")
   #print(out.shape) #(100,32,32,32)
   return out, cache
+
+
+
+
 </code></pre>
