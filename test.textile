@@ -1,0 +1,27 @@
+<pre><code>
+CS231
+start: 
+cd assignment2
+sudo pip install virtualenv      # This may already be installed
+virtualenv .env                  # Create a virtual environment
+source .env/bin/activate         # Activate the virtual environment
+pip install -r requirements.txt  # Install dependencies
+pip install jupyter
+jupyter notebook
+# Work on the assignment for a while ...
+deactivate                       # Exit the virtual environment
+
+run
+python ThreeLayerConvnet.py
+
+np.pad
+z= np.ones((2, 3, 4, 5))
+print(z)
+z2 = np.pad(z, ((0, 0), (0, 0), (3, 3), (3, 3)), mode='constant')
+print("z2")
+print(z2)
+np.arange
+#x = np.arange(6).reshape(2,3)
+#print(x)
+#print(np.ascontiguousarray(x, dtype=np.float3
+</code></pre>
