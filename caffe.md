@@ -1,3 +1,5 @@
+http://adilmoujahid.com/posts/2016/06/introduction-deep-learning-python-caffe/
+
 https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215
 
 https://yangcha.github.io/Caffe-Conda3/
