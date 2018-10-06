@@ -5,7 +5,17 @@ When you use Pronunciation, you are also using the Google Assistant, and the Goo
 Tuyen may, in the future, modify Pronunciation to run on infrastructure which Tuyen has full access to, which would allow Tuyen access to additional information about your interaction with the app. Should that occur, Tuyen will comply with its obligations under applicable privacy law, including updating this Privacy Policy as required.
 
 
+ForKid
 
+Apple Color
+English for Kid - Level 1
+Talk to Apple Color
+vienuyen001@gmail.com
+Miss. Vien
+https://docs.google.com/document/d/1gVsFyhX4WHsSPiM1SFlv_vVMNlwUaezsLdz7NdKN0tg
+
+
+https://sites.google.com/
 
 
 
